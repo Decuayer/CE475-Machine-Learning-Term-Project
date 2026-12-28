@@ -63,7 +63,7 @@ The script replaces `predictions.csv` and the files in `plots/`. On macOS, XGBoo
 
 ## Data
 
-`data.xlsx` was handed out in the course. It contains the data and the assignment instructions, and was not made by the author of this repository. Its source and the right to share it are not documented. The file is included only so that the project can be followed; please do not reuse or redistribute it.
+`data.xlsx` was handed out in the course. This copy contains only the data sheet; the values are unchanged. The data were not made by the author of this repository. Its source and the right to share it are not documented. The file is included only so that the project can be followed; please do not reuse or redistribute it.
 
 ## License
 
